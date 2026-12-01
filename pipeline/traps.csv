@@ -1,0 +1,39 @@
+trap,subject,background
+glyph of warding,"A round flat slab of pale stone with a golden-yellow protective sigil carved into its face, the carved lines glowing softly with warm golden light",white
+decoy,"A crude life-sized straw-and-cloth dummy of a cloaked adventurer, standing upright and tied to a tall wooden stake planted in the ground, its straw arms hanging at its sides, a faint green shimmer around it",white
+web,"A thick, dense sheet of grey-white spider web spread low across the ground between a few broken stones, heavy with tangled strands and dust",black
+trap door,"A square trapdoor of dark oak planks bound with black iron, sunk into the ground so that its surface sits below the surrounding floor, inside a deep, recessed square stone frame, a thin black gap along one edge",white
+pit,"A round hole dug into the ground, its rim of broken earth and stones, the inside dropping away into deep black darkness",white
+spiked pit,"A round pit dug into the ground, its rim of broken earth and stones, the hole dark inside, and deep down at the bottom of the hole, mostly hidden in its shadow, a few short sharpened wooden stakes, their points well below the rim",white
+poison pit,"A round pit dug into the ground, its rim of broken earth and stones, the hole dark inside, and deep down at the bottom of the hole, mostly hidden in its shadow, a few short sharpened wooden stakes with sickly green poisoned tips, their points well below the rim",white
+rune of summon foe,"A round flat slab of dark stone with a blue sigil of a beckoning clawed hand carved into its face, the carved lines glowing with cold blue light",white
+rune of summoning,"A round flat slab of dark stone with a blue summoning circle of interlocking rings carved into its face, the carved lines glowing with cold blue light",white
+rune of necromancy,"A round flat slab of dark stone with a blue sigil of a grinning skull carved into its face, the carved lines glowing with cold blue light, a few small bones lying beside it",white
+rune of dragonsong,"A round flat slab of dark stone with a blue sigil of a coiled dragon carved into its face, the carved lines glowing with cold blue light",white
+hellhole,"A round flat slab of dark stone with a blue sigil of a horned demon's face carved into its face, the carved lines glowing with cold blue light, the stone around it scorched black",white
+teleport rune,"A round flat slab of dark stone with an orange spiral sigil carved into its face, the carved lines glowing with warm orange light",white
+fire trap,"A scorched, blackened round patch of cracked floor stone, glowing faintly orange-red in its cracks, with a few small embers",white
+acid trap,"A stained round patch of pitted, eaten-away floor stone, wet with a sickly bright green acid pooled in its pits",white
+slow dart,"A square stone pressure plate set in the floor, and beside it a small iron dart launcher with a row of holes, a few short darts with dull grey fletching lying on the plate",white
+strength loss dart,"A square stone pressure plate set in the floor, and beside it a small iron dart launcher with a row of holes, a few short darts with red fletching lying on the plate",white
+dexterity loss dart,"A square stone pressure plate set in the floor, and beside it a small iron dart launcher with a row of holes, a few short darts with yellow fletching lying on the plate",white
+constitution loss dart,"A square stone pressure plate set in the floor, and beside it a small iron dart launcher with a row of holes, a few short darts with black fletching lying on the plate",white
+blinding gas trap,"A round iron grate set in the floor, with a thick plume of pale white-grey gas curling up out of it",black
+confusion gas trap,"A round iron grate set in the floor, with a thin wisp of shimmering violet gas curling up out of it",white
+poison gas trap,"A round iron grate set in the floor, with a thin wisp of sickly yellow-green gas curling up out of it",white
+sleep gas trap,"A round iron grate set in the floor, with a thin wisp of soft pale blue gas curling up out of it",white
+aggravation trap,"A small bronze alarm bell mounted on a short iron post, a taut tripwire running from it along the ground, with a faint red glow",white
+siren,"A small brass horn mounted on a short iron post pointing upward, a taut tripwire running from it along the ground",white
+mine trap,"A squat round iron canister half buried in the ground, its lid studded with rivets and a short fuse sticking out of the top",white
+blast trap,"A small cluster of three round clay pots sealed with wax and bound together with cord, half buried in loose earth, a short fuse sticking out",white
+mind blasting trap,"A round flat slab of dark stone with a green sigil of an open eye inside a spiked circle carved into its face, the carved lines glowing with eerie green light",white
+brain smashing trap,"A round flat slab of dark stone with a green sigil of a cracked skull carved into its face, the carved lines glowing with eerie green light",white
+rock fall trap,"A square stone pressure plate set in the floor, with a heavy rough boulder and some loose fallen rocks resting on its edge",white
+earthquake trap,A square stone pressure plate set in the floor with deep cracks radiating out from it through the surrounding broken stone,white
+block fall trap,"A square stone pressure plate set in the floor, with a large square-cut stone block resting next to it",white
+area blast trap,"An old bronze mechanism of interlocking gears and a lever set in a round stone housing in the floor, green with age",white
+blinding flash trap,"A round brass plate set in the floor with a large clear faceted crystal mounted at its centre, the crystal glowing bright pale yellow",white
+blinding trap,"A round brass plate set in the floor with a large faceted crystal of black obsidian mounted at its centre, a faint grey haze of darkness around it",white
+mana drain trap,"A round flat slab of dark stone with a light purple sigil of a draining spiral carved into its face, the carved lines glowing with soft purple light",white
+knife trap,"A square stone pressure plate set in the floor, with a ring of long, sharp, gleaming steel knife blades jutting straight up out of narrow slots around its edges",white
+petrifying trap,"A round flat slab of pale grey stone with a blue sigil of a snake-haired gorgon's face carved into its face, the carved lines glowing with cold blue light",white

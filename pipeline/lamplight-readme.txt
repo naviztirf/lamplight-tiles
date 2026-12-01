@@ -1,0 +1,69 @@
+LAMPLIGHT
+128x128 tiles for Angband 4.2.6
+
+
+WHAT YOU NEED
+
+  - Angband 4.2.6. Other versions are not supported.
+    https://github.com/angband/angband/releases
+  - About 35 MB of disk space, and about 130 MB of memory while playing.
+
+Your saved characters are not affected.
+
+
+INSTALLING
+
+ 1. Close Angband.
+ 2. Copy the "lamplight" folder and "list.txt" into Angband's lib/tiles
+    folder, replacing the list.txt that is there.
+ 3. Start Angband and load or make a character. When you can see the
+    map, choose Lamplight from the Graphics menu. (On Windows this is
+    Options > Graphics. The tilesets are grey until the map is showing.)
+
+On a Mac, lib/tiles is inside the app: Control-click Angband.app, choose
+Show Package Contents, and open Contents/Resources/lib/tiles. This has
+not been tested with the official Mac app. Unmodified Angband 4.2.6 can
+also crash while drawing tiles on macOS 26, with any tileset.
+
+
+TILE SIZE ON WINDOWS
+
+For full-size tiles, tick Options > Graphics > Enable nice graphics. You
+will see less of the map. To go back, untick it, choose Window > Reset
+Layout, and choose Lamplight again.
+
+
+OTHER TILESETS
+
+The list.txt here has the six tilesets Angband comes with, plus
+Lamplight. If you have added your own, keep your list.txt and put these
+lines at the end of it, changing 7 to the next number if it is used:
+
+    name:7:Lamplight
+    directory:lamplight
+    size:128:128:lamplight-128.png
+    pref:graf-lamplight.prf
+    extra:1:24:30
+
+To remove Lamplight, choose another tileset, close Angband, delete the
+lamplight folder and take those lines out of list.txt.
+
+
+GOOD TO KNOW
+
+Your character's picture follows race and class. Angband 4.2.6 has no
+appearance or gender choice, so it shows the masculine pictures.
+
+
+CREDITS
+
+The artwork was made with AI image generators and then picked one by one
+and processed into tiles. Most of it was generated locally with Draw
+Things (Qwen-Image and FLUX.1 schnell). The catoblepas, cyclops and clay
+golem were made with ChatGPT.
+
+Shockbolt's tileset, by Raymond Gaustadnes, with tile conversion and
+placement by Blue Baron, was the reference for how a complete Angband
+tileset is put together. Lamplight contains none of Shockbolt's artwork.
+
+Angband: https://rephial.org/
