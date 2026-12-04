@@ -1,5 +1,6 @@
-LAMPLIGHT
+LAMPLIGHT 1.0
 128x128 tiles for Angband 4.2.6
+https://github.com/naviztirf/lamplight-tiles
 
 
 A NOTE FROM IVAN
@@ -86,3 +87,14 @@ placement by Blue Baron, was the reference for how a complete Angband
 tileset is put together. Lamplight contains none of Shockbolt's artwork.
 
 Angband: https://rephial.org/
+
+
+LICENSE
+
+Lamplight is licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0): you may share and adapt it, including in
+other tilesets and games, as long as you give credit, link to the
+license and say if you made changes. The full text is in LICENSE.txt.
+
+Please credit it as:
+    Lamplight by Ivan, https://github.com/naviztirf/lamplight-tiles

@@ -24,7 +24,8 @@ Angband 4.2.6 and is free to anyone to try it out. I hope you enjoy. -Ivan
 
 ## Installing
 
-1. Download the zip from [Releases](../../releases) and close Angband.
+1. Download the zip from the [latest release](../../releases/latest) and
+   close Angband.
 2. Copy the `lamplight` folder and `list.txt` into Angband's `lib/tiles`
    folder, replacing the `list.txt` that is there.
 3. Start Angband and load or make a character. When you can see the map,
@@ -54,3 +55,13 @@ folder layout, so they won't run as they are.
 Shockbolt's tileset, by Raymond Gaustadnes, with tile conversion and placement
 by Blue Baron, was the reference for how a complete Angband tileset is put
 together. Lamplight contains none of Shockbolt's artwork.
+
+## License
+
+Lamplight is licensed under [Creative Commons Attribution 4.0
+International](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0): you
+may share and adapt it, including in other tilesets and games, as long as you
+give credit, link to the license and say if you made changes. The full text is
+in [LICENSE](LICENSE). Please credit it as:
+
+> Lamplight by Ivan, https://github.com/naviztirf/lamplight-tiles
