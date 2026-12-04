@@ -2,6 +2,25 @@ LAMPLIGHT
 128x128 tiles for Angband 4.2.6
 
 
+A NOTE FROM IVAN
+
+Way back in the mid 1990's I was a tech support rep for a hard drive
+company, spending my days on the phone with customers, helping them
+connect SCSI drives to Macs. The job didn't require my full brain, so I
+would entertain myself by playing video games while waiting for the
+customer to follow my instructions, a habit for which I was given
+multiple reprimands. Until I found Angband, which I could play on my
+linux machine and no one ever thought it was a game because of its ASCII
+art graphics. I had played Moria when I was younger, but I found Angband
+to be a much richer experience. Over the years I still find myself
+starting a new character and seeing how far I can get, and I've played a
+lot with Shockbolt's graphics. This year I had a strong desire to play
+with new art, so with the help of AI and thousands of iterations later,
+I have created this set. This project was just for myself, but works
+with vanilla Angband 4.2.6 and is free to anyone to try it out. I hope
+you enjoy. -Ivan
+
+
 WHAT YOU NEED
 
   - Angband 4.2.6. Other versions are not supported.
