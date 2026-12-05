@@ -40,10 +40,7 @@ The readme in the zip covers tile sizes, Macs, other tilesets and removal.
 
 - Made for Angband 4.2.6, and played with the official versions for Windows
   and Mac.
-- The official Mac app draws every tileset, including the ones Angband
-  comes with, twice as tall as it is wide, and no setting changes that. It
-  has been reported to the Angband developers, with a one-line fix:
-  [angband#6903](https://github.com/angband/angband/issues/6903).
+
 - Angband 4.2.6 has no appearance choice, so it shows the masculine
   character tiles. Feminine and non-binary tiles are included for the
   modified game they were made with.
