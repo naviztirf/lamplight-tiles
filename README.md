@@ -4,7 +4,7 @@ A 128x128 tileset for [Angband](https://github.com/angband/angband) 4.2.6.
 It covers the whole game: monsters, characters, items, traps, terrain and
 spell effects.
 
-![A hippogriff, a half-troll warrior and a yeti](images/dungeon.png)
+![A mage, an orc, a warg and a giant rodent in a torch-lit dungeon](images/cover.png)
 
 ## A note from Ivan
 
